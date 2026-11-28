@@ -54,10 +54,10 @@ InventoryManagementSystem/
 3. Upload the contents of this project folder (not just the ZIP file).
 4. Add the README.md file and commit the changes.
 5. Copy the repository URL, for example:
-   `https://github.com/shreya rami/InventoryManagementSystem`
+   `https://github.com/shreyarami/InventoryManagementSystem`
 6. Paste that URL into the internship form's GitHub project URL field.
 
-Replace `shreya rami` with your actual GitHub shreya rami. Do not submit the example URL.
+Replace `shreyarami` with your actual GitHub shreyarami. Do not submit the example URL.
 
 ## Notes
 This is a local learning project. It does not include cloud hosting, multi-user login, or a production database.
